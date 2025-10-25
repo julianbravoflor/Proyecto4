@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CrediAvanza - Menú Principal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { padding-top: 50px; }
+        .container { max-width: 800px; }
+        .opcion-habilitada { background-color: #d1e7dd; border-color: #badbcc; }
+        .opcion-deshabilitada { background-color: #f8d7da; border-color: #f5c2c7; color: #842029; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="text-center mb-4">🏦 CrediAvanza: Proyecto de Clasificación de Riesgo Crediticio</h1>
+        <p class="text-center text-muted">Selecciona una opción para comenzar. El estado actual del proyecto se resetea al cargar el fichero CSV.</p>
+
+        {% with messages = get_flashed_messages(with_categories=true) %}
+          {% if messages %}
+            {% for category, message in messages %}
+                <div class="alert alert-{{ category }} alert-dismissible fade show" role="alert">
+                    {{ message }}
+                    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                </div>
+            {% endfor %}
+          {% endif %}
+        {% endwith %}
+
+        <div class="list-group">
+            
+            {# CRÍTICO: Aseguramos que ultima_opcion siempre tenga un valor (0 por defecto) #}
+            {% set ultima_opcion = ultima_opcion | default(0) %}
+            
+            {% set opciones = [
+                (1, 'Carga de fichero CSV', True, 'Carga inicial del dataset.'),
+                (2, 'Limpieza de datos y tratamiento de valores nulos', (ultima_opcion >= 1), 'Eliminación de nulos y preprocesamiento básico.'),
+                (3, 'Codificación de variables categóricas', (ultima_opcion >= 2), 'Transformación de variables como Ocupación, Nivel Educativo, etc.'),
+                (4, 'Entrenamiento de modelos de clasificación (KNN, Árbol de decisión)', (ultima_opcion >= 3), 'Generación de los modelos predictivos.'),
+                (5, 'Evaluación con F1-score, matriz de confusión, validación cruzada', (ultima_opcion >= 4), 'Análisis de rendimiento de los modelos.'),
+                (6, 'Propuesta de integración del sistema (formulario de predicción)', (ultima_opcion >= 4), 'Formulario para que un usuario introduzca datos y reciba una predicción.')
+            ] %}
+
+            {% for num, nombre, habilitada, descripcion in opciones %}
+                <form method="POST" action="{{ url_for('ejecutar_opcion', num_opcion=num) }}" class="mb-2">
+                    <button 
+                        type="submit" 
+                        class="list-group-item list-group-item-action {% if habilitada %}opcion-habilitada{% else %}opcion-deshabilitada{% endif %}"
+                        {% if not habilitada %}disabled{% endif %}>
+                        <div class="d-flex w-100 justify-content-between">
+                            <h5 class="mb-1">{{ num }}. {{ nombre }}</h5>
+                            <small class="text-muted">{% if habilitada %}LISTA PARA USAR{% else %}REQUIERE OPCIÓN {{ num-1 }}{% endif %}</small>
+                        </div>
+                        <p class="mb-1">{{ descripcion }}</p>
+                        {% if ultima_opcion == num %}
+                            <small class="text-success fw-bold">✅ ESTA OPCIÓN FUE LA ÚLTIMA EJECUTADA.</small>
+                        {% endif %}
+                    </button>
+                </form>
+            {% endfor %}
+
+        </div>
+
+        <form method="POST" action="{{ url_for('ejecutar_opcion', num_opcion=7) }}" class="mt-4">
+            <button type="submit" class="btn btn-danger w-100 btn-lg">7. SALIR (Finalizar Programa) 🛑</button>
+        </form>
+
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

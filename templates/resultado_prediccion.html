@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>CrediAvanza - Resultado Predicción</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { padding-top: 30px; background-color: #f8f9fa; }
+        .container { max-width: 700px; }
+        .card-header { background-color: #28a745; color: white; }
+        .card-title { font-size: 2.5rem; }
+        .riesgo-bajo { color: #28a745; font-weight: bold; }
+        .riesgo-medio { color: #ffc107; font-weight: bold; }
+        .riesgo-alto { color: #dc3545; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="mb-4 text-center">Resultado de la Valoración de Riesgo</h1>
+
+        <div class="card shadow-lg">
+            <div class="card-header text-center">
+                <h4 class="mb-0">Verificación Finalizada</h4>
+            </div>
+            <div class="card-body text-center">
+                <h2 class="card-title mb-4">Nivel de Riesgo Predicho</h2>
+                
+                {% set riesgo_class = 'riesgo-' ~ riesgo.lower() %}
+                
+                <p class="display-1 {{ riesgo_class }}">
+                    {{ riesgo.upper() }}
+                </p>
+
+                <p class="lead mt-4">El modelo predice que el solicitante tiene un **RIESGO {{ riesgo.upper() }}**.</p>
+                <hr>
+
+                <h5 class="mt-4">Datos Ingresados:</h5>
+                <ul class="list-group list-group-flush text-start">
+                    {% for key, value in datos.items() %}
+                        <li class="list-group-item">
+                            <strong>{{ key | replace("_", " ") | title }}:</strong> {{ value }}
+                        </li>
+                    {% endfor %}
+                </ul>
+
+            </div>
+            <div class="card-footer text-center">
+                <a href="{{ url_for('opcion6_formulario') }}" class="btn btn-warning me-2">Nuevo Solicitante</a>
+                <a href="{{ url_for('menu_principal') }}" class="btn btn-primary">Volver al Menú</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

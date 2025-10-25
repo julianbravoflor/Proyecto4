@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>CrediAvanza - Error</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { padding-top: 50px; }
+        .container { max-width: 600px; }
+    </style>
+</head>
+<body>
+    <div class="container text-center">
+        <div class="card border-danger shadow-lg">
+            <div class="card-header bg-danger text-white">
+                <h1 class="card-title mb-0">{{ error_title }}</h1>
+            </div>
+            <div class="card-body">
+                <p class="card-text fs-5 text-danger">
+                    {{ error_message | safe }}
+                </p>
+            </div>
+            <div class="card-footer">
+                {% if show_back_button %}
+                <a href="{{ url_for('menu_principal') }}" class="btn btn-primary btn-lg">
+                    Volver al Menú Principal
+                </a>
+                {% else %}
+                <a href="{{ url_for('menu_principal') }}" class="btn btn-secondary btn-lg">
+                    Volver al Menú Principal
+                </a>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</body>
+</html>
