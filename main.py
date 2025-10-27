@@ -138,6 +138,8 @@ def opcion1_carga_csv():
                                error_message=error_msg,
                                show_back_button=True)
 
+# C:\PYTHON\Proyecto4\main.py (Modificación en opcion2_limpieza_datos)
+
 @app.route('/opcion2_limpieza_datos')
 def opcion2_limpieza_datos():
     """Ejecuta la Opción 2: Limpieza de datos."""
@@ -149,16 +151,19 @@ def opcion2_limpieza_datos():
         return redirect(url_for('menu_principal'))
 
     try:
-        df_limpio, explicacion = limpieza_datos.limpiar_y_tratar_nulos(DATAFRAME_FILE)
+        # 🚨 MODIFICACIÓN: Recibe tres valores 🚨
+        df_limpio, explicacion, boxplots_html = limpieza_datos.limpiar_y_tratar_nulos(DATAFRAME_FILE)
         
         tabla_html = df_limpio.head(10).to_html(classes=['table', 'table-striped'], index=False)
         
         estado_ejecucion[2] = True
         guardar_estado()
         
+        # 🚨 MODIFICACIÓN: Envía 'boxplots_html' a la plantilla 🚨
         return render_template('limpieza_datos.html', 
                                explicacion=explicacion,
                                tabla_df=tabla_html,
+                               boxplots=boxplots_html,
                                opcion_num=2)
         
     except Exception as e:
@@ -167,7 +172,6 @@ def opcion2_limpieza_datos():
                                error_title="Error de Ejecución", 
                                error_message=error_msg,
                                show_back_button=True)
-
 
 @app.route('/opcion3_codificacion')
 def opcion3_codificacion():

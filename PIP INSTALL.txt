@@ -1,4 +1,0 @@
-pip install Flask pandas jupyter
-pip install scikit-learn
-pip list
-pip install Flask pandas scikit-learn

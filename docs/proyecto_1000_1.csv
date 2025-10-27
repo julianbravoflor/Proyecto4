@@ -1,0 +1,1001 @@
+Edad,Ingresos_Mensuales,Ocupacion,Historial_Crediticio,Nivel_Educativo,Estado_Civil,Numero_Dependientes,Porcentaje_Endeudamiento,nivel_riesgo
+69,6038,Empleado,Malo,Media,Soltero,0,35.57,alto
+110,9865,Autónomo,Bueno,Media,Soltero,2,37.43,bajo
+32,2219,Empleado,Malo,Superior,Casado,0,35.9,alto
+89,7041,Autónomo,Malo,Básica,Casado,4,23.93,alto
+78,2060,Estudiante,Malo,Media,Casado,0,37.58,alto
+38,5287,Empleado,Malo,Postgrado,Soltero,0,51.1,medio
+100,1619,Autónomo,Sin Historial,Media,Casado,1,11.62,medio
+104,8512,Empleado,Malo,Media,Casado,1,17.4,alto
+92,1342,Desempleado,Bueno,Postgrado,Soltero,4,30.41,alto
+92,2832,Autónomo,Regular,Media,Divorciado,1,14.16,medio
+105,2824,Estudiante,Bueno,Básica,Casado,1,2.95,bajo
+41,1994,Autónomo,Regular,Superior,Soltero,2,,medio
+20,3490,Empleado,Regular,Media,Soltero,1,5.0,medio
+39,9310,Autónomo,Bueno,Superior,Divorciado,5,23.96,medio
+70,7984,Desempleado,Bueno,Postgrado,Viudo,3,41.38,medio
+19,1604,Autónomo,Bueno,Media,Casado,4,34.0,alto
+105,235,Estudiante,Sin Historial,Superior,Casado,2,24.19,alto
+47,1908,Jubilado,Sin Historial,Superior,Divorciado,1,13.54,alto
+55,8567,Empleado,Bueno,Media,Soltero,1,35.16,medio
+19,3530,Empleado,nan,Superior,Soltero,2,15.17,medio
+81,5256,Autónomo,Regular,Media,Soltero,1,33.99,medio
+77,2635,Empleado,Bueno,Superior,Soltero,2,32.11,medio
+38,8162,Estudiante,Bueno,Básica,Viudo,2,32.27,medio
+50,9762,Jubilado,Regular,Superior,Viudo,1,20.4,bajo
+93,2560,Empleado,Malo,Media,Soltero,1,60.53,alto
+75,5415,Empleado,Malo,Postgrado,Casado,1,35.37,alto
+39,3391,Estudiante,Bueno,Básica,Divorciado,3,25.82,bajo
+106,5951,Empleado,Bueno,Superior,Casado,1,33.96,bajo
+66,5468,Estudiante,Regular,Superior,Casado,2,18.38,medio
+108,8007,Empleado,Bueno,Superior,Divorciado,3,24.21,medio
+76,9064,Autónomo,Bueno,Superior,Casado,1,65.88,alto
+59,9444,Empleado,Bueno,Superior,Casado,0,18.49,bajo
+109,6413,Autónomo,Sin Historial,Superior,Casado,3,28.83,alto
+77,6941,Autónomo,Sin Historial,Postgrado,Divorciado,2,23.16,medio
+97,9506,Autónomo,Regular,Media,Soltero,1,14.41,alto
+32,4820,Empleado,Sin Historial,Superior,Soltero,2,,alto
+79,2898,Estudiante,Bueno,Postgrado,Casado,0,30.55,medio
+79,7546,Jubilado,Regular,Postgrado,Divorciado,0,43.67,bajo
+64,77,Empleado,Bueno,Postgrado,Divorciado,0,42.16,alto
+79,7577,Empleado,Malo,Media,Casado,2,43.51,alto
+68,4227,Empleado,nan,Media,Soltero,0,16.23,alto
+72,600,Autónomo,Malo,Superior,Casado,2,39.61,alto
+81,1065,Autónomo,Regular,Superior,Viudo,1,39.98,medio
+20,2136,Autónomo,Malo,Superior,Soltero,1,14.68,medio
+68,9510,Empleado,Bueno,Superior,Viudo,3,,bajo
+24,6943,Empleado,Sin Historial,Postgrado,Casado,1,8.16,alto
+38,7804,Autónomo,Regular,Media,Divorciado,1,40.04,medio
+90,6565,Autónomo,Regular,Postgrado,Divorciado,0,39.98,medio
+56,5984,Desempleado,Regular,Superior,Soltero,4,51.46,alto
+35,5142,Empleado,Malo,Media,Viudo,0,26.57,alto
+21,4670,Autónomo,Bueno,Superior,Casado,4,36.77,medio
+106,2190,Empleado,Malo,Superior,Casado,1,44.82,alto
+77,9184,Empleado,Bueno,Media,Soltero,2,18.69,bajo
+31,2712,Estudiante,Malo,Media,Soltero,1,16.41,medio
+26,2192,Autónomo,Sin Historial,Postgrado,Soltero,1,19.16,alto
+107,1248,Desempleado,Sin Historial,Media,Casado,1,24.76,alto
+70,4033,Empleado,Regular,Superior,Soltero,1,16.94,bajo
+19,1997,Empleado,Regular,Superior,Casado,1,19.8,medio
+101,3687,Estudiante,Bueno,Superior,Soltero,1,43.21,medio
+109,4018,Autónomo,Malo,Superior,Soltero,0,28.55,alto
+77,1970,Empleado,Bueno,Media,Soltero,3,34.6,alto
+88,8389,Empleado,Regular,Superior,Casado,1,21.74,alto
+61,5765,Empleado,Bueno,Media,Soltero,0,20.75,bajo
+25,1202,Jubilado,Bueno,Superior,Casado,3,34.28,alto
+64,8135,Empleado,Malo,Media,Casado,1,31.89,alto
+52,5567,Empleado,Bueno,Superior,Divorciado,2,41.67,medio
+95,7667,Empleado,Malo,Media,Viudo,1,49.52,alto
+98,5742,Empleado,Bueno,Media,Casado,2,19.63,bajo
+53,5788,Empleado,Bueno,Media,Divorciado,1,42.92,bajo
+67,5408,Autónomo,Regular,Media,Divorciado,2,13.8,alto
+21,8669,Empleado,Bueno,Postgrado,Divorciado,4,61.11,alto
+19,9446,Estudiante,Bueno,Media,Casado,0,18.21,medio
+23,922,Empleado,Malo,Postgrado,Viudo,1,40.36,alto
+71,419,Autónomo,Bueno,Postgrado,Casado,0,13.69,medio
+21,2204,Jubilado,Sin Historial,Superior,Casado,0,27.72,medio
+71,1120,Autónomo,Bueno,Media,Casado,2,53.19,alto
+110,950,Autónomo,Bueno,Media,Soltero,0,17.73,alto
+80,2336,Empleado,Malo,Superior,Casado,1,63.06,alto
+35,5373,Empleado,Bueno,Media,Casado,0,29.92,medio
+107,2243,Autónomo,Bueno,Básica,Casado,0,44.64,medio
+61,2645,Desempleado,Regular,Superior,Divorciado,3,36.04,medio
+51,4612,Autónomo,Bueno,Postgrado,Divorciado,3,36.86,bajo
+91,1865,Autónomo,Sin Historial,Superior,Casado,1,8.61,alto
+79,6028,Estudiante,Bueno,Media,Divorciado,3,22.91,bajo
+31,7326,Autónomo,Malo,Superior,Divorciado,1,47.94,alto
+65,6371,Empleado,Sin Historial,Media,Divorciado,5,24.84,medio
+32,6359,Autónomo,Regular,Media,Casado,1,32.08,medio
+89,7863,Desempleado,Sin Historial,Postgrado,Soltero,3,6.79,alto
+95,3228,Empleado,Regular,Media,Viudo,1,21.94,medio
+104,3719,Autónomo,nan,Media,Soltero,2,46.85,medio
+79,2371,Empleado,Bueno,Básica,Casado,1,10.76,alto
+57,2891,Autónomo,Malo,Postgrado,Soltero,2,40.76,alto
+102,3756,Empleado,Regular,Superior,Soltero,0,32.67,alto
+97,4225,Autónomo,Regular,Superior,Soltero,2,26.46,medio
+99,94,Estudiante,Malo,Superior,Casado,1,25.8,medio
+70,2674,Empleado,Malo,Media,Casado,1,22.63,medio
+41,6898,Autónomo,Bueno,Superior,Divorciado,2,23.97,medio
+43,793,Estudiante,Bueno,Media,Divorciado,1,43.95,alto
+106,2116,Jubilado,Malo,Básica,Casado,2,23.52,alto
+77,5779,Empleado,Malo,Superior,Viudo,0,57.11,alto
+58,6166,Empleado,nan,Postgrado,Casado,0,34.49,medio
+46,814,Empleado,Malo,Básica,Soltero,2,21.36,medio
+32,345,Desempleado,nan,Media,Divorciado,1,44.6,alto
+62,8554,Jubilado,Malo,Media,Divorciado,1,39.36,alto
+82,2443,Autónomo,Bueno,Media,Viudo,4,5.19,alto
+106,7783,Estudiante,Bueno,Postgrado,Casado,2,14.48,medio
+88,984,Autónomo,Malo,Superior,Divorciado,1,28.27,alto
+26,7790,Autónomo,Malo,Superior,Casado,1,6.25,alto
+105,9831,Empleado,Bueno,Superior,Soltero,1,61.36,alto
+18,827,Estudiante,Regular,Media,Soltero,2,42.33,alto
+25,3531,Empleado,nan,Superior,Soltero,1,29.8,alto
+105,7147,Estudiante,Regular,Superior,Casado,3,24.86,bajo
+80,4451,Estudiante,Regular,Superior,Divorciado,0,21.01,medio
+28,3876,Estudiante,Regular,Postgrado,Casado,0,0.54,medio
+98,5959,Empleado,Bueno,Superior,Casado,4,4.01,bajo
+25,126,Empleado,Regular,Media,Soltero,2,58.52,alto
+52,3177,Empleado,Regular,Postgrado,Soltero,2,53.6,alto
+52,8795,Empleado,Bueno,Media,Divorciado,1,21.36,medio
+50,6024,Empleado,Malo,Básica,Casado,3,43.62,alto
+22,5109,Jubilado,Regular,Media,Casado,3,37.6,alto
+58,4146,Autónomo,Sin Historial,Media,Divorciado,2,39.36,alto
+45,7196,Empleado,Sin Historial,Superior,Soltero,0,8.62,medio
+24,3368,Empleado,Bueno,Superior,Casado,0,2.88,medio
+90,3797,Empleado,Malo,Postgrado,Soltero,0,47.74,alto
+89,1792,Autónomo,Regular,Superior,Soltero,1,0.31,medio
+29,5732,Autónomo,Sin Historial,Superior,Soltero,0,27.78,alto
+51,3476,Jubilado,Bueno,Básica,Soltero,2,24.48,medio
+50,3417,Autónomo,Malo,Básica,Divorciado,0,23.1,alto
+65,1645,Desempleado,Malo,Superior,Divorciado,4,34.72,alto
+40,9397,Jubilado,Bueno,Superior,Soltero,0,19.84,medio
+79,3030,Empleado,Bueno,Postgrado,Casado,0,35.94,bajo
+105,2872,Jubilado,Malo,Media,Divorciado,0,32.12,alto
+54,3072,Empleado,Malo,Básica,Soltero,2,61.48,alto
+61,1854,Estudiante,Bueno,Superior,Soltero,0,9.22,alto
+103,4021,Empleado,Malo,Media,Casado,2,30.44,alto
+108,4662,Jubilado,Regular,Básica,Divorciado,1,36.47,bajo
+52,6514,Jubilado,Malo,Superior,Soltero,2,26.15,alto
+82,5031,Estudiante,Bueno,Media,Casado,1,9.94,bajo
+64,2708,Estudiante,Sin Historial,Superior,Soltero,2,48.86,alto
+95,7112,Empleado,Bueno,Media,Divorciado,3,35.05,medio
+20,9524,Empleado,Regular,Media,Casado,0,11.0,bajo
+18,8393,Empleado,Bueno,Media,Viudo,3,36.58,medio
+22,3507,Empleado,Bueno,Postgrado,Soltero,3,55.52,medio
+107,6456,Autónomo,Regular,Media,Soltero,2,29.46,alto
+31,4212,Empleado,Bueno,Superior,Casado,1,29.97,medio
+44,7970,Desempleado,Sin Historial,Media,Casado,1,53.52,alto
+26,8766,Autónomo,Bueno,Superior,Viudo,3,15.44,bajo
+96,536,Estudiante,Regular,Media,Casado,2,55.91,medio
+32,1625,Empleado,Bueno,Superior,Divorciado,1,44.59,medio
+107,7973,Jubilado,Bueno,Superior,Casado,2,16.14,bajo
+59,8577,Jubilado,Bueno,Postgrado,Casado,0,19.98,medio
+94,8070,Autónomo,Regular,Media,Casado,0,22.13,medio
+68,8666,Autónomo,Regular,Básica,Soltero,3,2.5,bajo
+80,8609,Estudiante,Regular,Básica,Viudo,1,33.91,alto
+69,6490,Empleado,Regular,Postgrado,Casado,2,16.82,medio
+21,3600,Autónomo,Regular,Superior,Casado,1,34.45,alto
+40,6783,Empleado,Bueno,Superior,Casado,1,10.64,bajo
+32,9146,Empleado,Regular,Media,Soltero,1,43.85,alto
+60,4971,Empleado,nan,Media,Soltero,4,41.06,medio
+46,1205,Empleado,Regular,Básica,Divorciado,0,19.41,medio
+53,1990,Empleado,Malo,Postgrado,Soltero,1,35.39,alto
+30,5299,Empleado,Bueno,Superior,Soltero,3,31.24,bajo
+49,3572,Desempleado,Malo,Postgrado,Casado,0,52.23,alto
+88,5975,Autónomo,Malo,Media,Viudo,1,14.51,alto
+76,6320,Desempleado,Regular,Superior,Casado,1,27.72,medio
+103,4380,Empleado,nan,Superior,Casado,0,20.39,bajo
+45,4757,Empleado,Bueno,Media,Soltero,3,30.67,medio
+83,2713,Autónomo,Bueno,Postgrado,Soltero,0,38.0,medio
+59,5588,Empleado,Malo,Postgrado,Soltero,2,20.22,alto
+62,966,Empleado,Sin Historial,Postgrado,Soltero,0,24.54,medio
+79,4944,Autónomo,Bueno,Superior,Divorciado,2,44.49,medio
+74,3432,Empleado,Bueno,Media,Casado,1,50.36,alto
+23,688,Autónomo,Bueno,Media,Divorciado,3,37.4,alto
+45,4243,Autónomo,Bueno,Postgrado,Soltero,3,27.93,medio
+45,3701,Empleado,Malo,Básica,Soltero,2,26.5,alto
+61,8533,Empleado,Regular,Superior,Soltero,3,38.22,medio
+101,5182,Estudiante,Bueno,Superior,Casado,2,33.42,alto
+47,9916,Autónomo,Regular,Superior,Divorciado,1,5.27,bajo
+79,6704,Empleado,Bueno,Postgrado,Soltero,0,38.59,medio
+92,4422,Desempleado,Bueno,Media,Casado,2,17.09,bajo
+109,9984,Empleado,Malo,Media,Soltero,0,8.75,alto
+106,1759,Autónomo,nan,Básica,Viudo,1,4.97,alto
+79,9181,Desempleado,Sin Historial,Superior,Soltero,0,26.76,medio
+18,2482,Empleado,Bueno,Media,Viudo,0,14.75,alto
+44,8058,Empleado,Sin Historial,Media,Casado,4,,alto
+79,951,Empleado,Malo,Postgrado,Casado,2,24.62,alto
+94,8914,Empleado,Malo,Postgrado,Casado,0,22.64,medio
+20,2079,Empleado,Regular,Media,Soltero,3,27.75,alto
+87,2717,Autónomo,Regular,Media,Casado,0,20.57,medio
+89,4524,Empleado,Bueno,Postgrado,Casado,1,57.44,alto
+44,9692,Autónomo,Bueno,Básica,Viudo,2,37.76,bajo
+26,8477,Desempleado,Bueno,Básica,Divorciado,2,22.51,alto
+79,7311,Estudiante,Bueno,Media,Soltero,1,,medio
+54,7186,Autónomo,Regular,Superior,Casado,4,51.22,alto
+68,2065,Empleado,Malo,Media,Casado,1,44.35,medio
+61,768,Autónomo,Regular,Postgrado,Casado,2,9.06,alto
+41,5490,Autónomo,Bueno,Superior,Soltero,3,15.39,bajo
+96,6645,Empleado,nan,Superior,Viudo,0,18.27,medio
+76,5083,Empleado,Sin Historial,Media,Soltero,2,23.4,alto
+49,5232,Jubilado,Malo,Superior,Casado,1,21.07,alto
+105,5797,Empleado,nan,Superior,Soltero,1,30.51,bajo
+69,9138,Empleado,Regular,Superior,Casado,1,41.04,medio
+79,4926,Empleado,nan,Superior,Casado,1,43.54,medio
+75,6016,Empleado,Bueno,Superior,Soltero,2,25.1,bajo
+69,3335,Estudiante,Regular,Postgrado,Soltero,2,5.48,medio
+29,8038,Estudiante,Bueno,Postgrado,Casado,1,14.39,medio
+56,4873,Estudiante,Bueno,Superior,Casado,2,22.2,bajo
+19,1481,Empleado,Bueno,Básica,Viudo,3,11.32,medio
+20,6305,Empleado,Malo,Básica,Casado,2,47.11,medio
+73,3451,Autónomo,Malo,Media,Casado,2,12.31,medio
+98,54,Empleado,Regular,Superior,Casado,3,39.26,medio
+76,7643,Empleado,Bueno,Superior,Casado,1,4.77,bajo
+19,3462,Estudiante,Sin Historial,Superior,Casado,1,39.86,alto
+19,832,Empleado,Malo,Postgrado,Divorciado,2,27.91,medio
+109,5954,Autónomo,Regular,Postgrado,Casado,0,52.69,alto
+71,8519,Empleado,Malo,Postgrado,Soltero,2,13.03,alto
+104,7221,Empleado,Bueno,Media,Soltero,0,21.54,bajo
+18,3310,Empleado,Bueno,Superior,Soltero,1,24.44,medio
+36,3300,Desempleado,Sin Historial,Media,Divorciado,0,27.71,medio
+19,6722,Estudiante,Bueno,Media,Divorciado,1,24.81,medio
+70,7218,Desempleado,Regular,Media,Casado,1,25.1,medio
+61,7776,Autónomo,Sin Historial,Media,Divorciado,2,24.85,medio
+107,3675,Empleado,Malo,Superior,Soltero,1,5.0,alto
+49,3054,Autónomo,Bueno,Postgrado,Viudo,2,44.9,medio
+87,7970,Autónomo,Bueno,Media,Soltero,1,72.92,alto
+49,2143,Estudiante,Bueno,Superior,Viudo,2,34.47,medio
+85,5207,Empleado,Malo,Superior,Divorciado,1,12.96,medio
+72,9503,Autónomo,Regular,Media,Casado,1,14.48,bajo
+92,2538,Empleado,Bueno,Superior,Soltero,1,39.2,bajo
+73,4547,Empleado,nan,Media,Viudo,2,35.78,medio
+34,5619,Estudiante,Regular,Superior,Divorciado,2,25.74,alto
+55,8356,Autónomo,Bueno,Superior,Casado,0,41.3,alto
+41,6612,Empleado,Regular,Media,Soltero,1,5.0,medio
+86,5005,Empleado,Malo,Media,Casado,0,41.31,alto
+87,822,Autónomo,Bueno,Superior,Casado,4,33.57,medio
+103,943,Estudiante,Bueno,Postgrado,Soltero,1,15.06,medio
+28,6150,Jubilado,Sin Historial,Media,Casado,2,8.5,medio
+33,4425,Desempleado,Regular,Superior,Divorciado,1,31.82,alto
+90,8966,Estudiante,Regular,Superior,Casado,0,,medio
+76,2198,Empleado,Regular,Postgrado,Divorciado,0,26.58,alto
+87,4242,Autónomo,Bueno,Postgrado,Casado,4,17.21,bajo
+97,3695,Empleado,Bueno,Superior,Casado,0,32.87,medio
+110,3452,Empleado,Regular,Superior,Casado,1,57.31,medio
+20,9106,Estudiante,Bueno,Postgrado,Casado,2,36.47,medio
+37,1308,Empleado,Bueno,Media,Casado,0,38.09,alto
+76,4177,Jubilado,Sin Historial,Media,Casado,0,48.34,alto
+53,8705,Autónomo,nan,Básica,Soltero,3,37.09,medio
+36,6852,Autónomo,Malo,Postgrado,Casado,1,18.29,alto
+107,6035,Autónomo,Sin Historial,Postgrado,Soltero,0,3.83,alto
+84,3594,Jubilado,Bueno,Media,Casado,2,16.18,bajo
+36,4841,Autónomo,nan,Superior,Divorciado,2,13.43,medio
+37,1409,Autónomo,Bueno,Superior,Viudo,3,39.89,medio
+88,4566,Empleado,nan,Media,Soltero,0,41.98,medio
+69,4491,Autónomo,nan,Postgrado,Casado,0,32.63,medio
+50,1555,Empleado,Malo,Media,Casado,0,10.97,alto
+57,804,Estudiante,nan,Básica,Viudo,2,56.8,alto
+56,1279,Autónomo,Regular,Superior,Casado,1,23.76,alto
+99,7083,Autónomo,Bueno,Superior,Casado,1,39.05,bajo
+18,5986,Empleado,Regular,Básica,Casado,1,30.74,bajo
+28,5619,Empleado,Regular,Superior,Casado,1,33.13,medio
+109,1387,Estudiante,Bueno,Superior,Casado,1,38.52,alto
+74,2679,Empleado,Malo,Media,Divorciado,0,19.56,medio
+106,2106,Empleado,nan,Media,Casado,0,49.58,medio
+67,8173,Empleado,Bueno,Superior,Soltero,1,6.31,bajo
+40,4223,Desempleado,Malo,Media,Casado,3,14.42,alto
+48,4831,Estudiante,Sin Historial,Postgrado,Casado,0,49.39,alto
+59,2768,Empleado,Sin Historial,Postgrado,Viudo,0,38.85,alto
+24,3186,Empleado,nan,Postgrado,Casado,1,68.11,alto
+33,2573,Empleado,Regular,Media,Divorciado,0,31.03,medio
+107,2599,Estudiante,nan,Postgrado,Soltero,0,55.51,alto
+77,4033,Autónomo,Malo,Superior,Casado,1,2.14,alto
+19,8428,Empleado,Bueno,Media,Viudo,2,8.8,bajo
+18,1304,Empleado,Regular,Básica,Casado,0,43.43,medio
+65,7368,Empleado,Malo,Básica,Divorciado,0,3.89,alto
+29,5877,Autónomo,Bueno,Superior,Casado,5,27.04,bajo
+86,1301,Estudiante,Malo,Superior,Divorciado,1,47.51,alto
+54,2541,Empleado,Malo,Media,Casado,0,37.52,medio
+49,2051,Empleado,Bueno,Superior,Soltero,0,30.17,alto
+26,6809,Empleado,Regular,Media,Divorciado,3,23.26,medio
+36,8633,Desempleado,Malo,Superior,Viudo,0,33.03,alto
+65,8996,Empleado,Regular,Media,Viudo,2,38.66,medio
+97,74,Estudiante,Bueno,Postgrado,Divorciado,1,20.09,medio
+20,6981,Autónomo,Bueno,Postgrado,Divorciado,1,35.58,medio
+37,5475,Empleado,Regular,Superior,Casado,1,46.18,medio
+41,8232,Empleado,Sin Historial,Media,Casado,2,26.66,alto
+71,7184,Empleado,Bueno,Media,Casado,1,31.02,medio
+50,5796,Autónomo,Malo,Postgrado,Casado,0,37.26,alto
+41,7141,Estudiante,Bueno,Media,Casado,2,38.27,bajo
+92,1622,Autónomo,Bueno,Media,Soltero,1,43.18,medio
+89,8041,Autónomo,Sin Historial,Básica,Casado,1,14.78,medio
+53,341,Empleado,Malo,Superior,Soltero,3,22.07,medio
+55,2074,Desempleado,Bueno,Superior,Casado,2,22.62,alto
+101,7992,Estudiante,Regular,Postgrado,Casado,2,16.44,bajo
+106,645,Empleado,Bueno,Media,Soltero,4,,alto
+42,4263,Desempleado,Regular,Media,Divorciado,3,5.0,bajo
+110,8801,Autónomo,Malo,Postgrado,Soltero,0,47.93,alto
+35,6136,Autónomo,Bueno,Postgrado,Soltero,2,6.69,medio
+99,8646,Estudiante,Bueno,Media,Casado,1,53.5,medio
+83,9900,Estudiante,Regular,Superior,Soltero,1,41.09,alto
+71,2969,Autónomo,Sin Historial,Media,Casado,1,23.91,medio
+52,3028,Empleado,nan,Postgrado,Casado,3,39.25,alto
+97,7643,Empleado,Bueno,Media,Soltero,0,36.38,bajo
+78,2681,Jubilado,Malo,Postgrado,Casado,1,13.47,alto
+58,3629,Empleado,Regular,Superior,Casado,4,29.78,medio
+50,4225,Empleado,Regular,Superior,Viudo,1,15.3,medio
+85,3067,Empleado,Malo,Básica,Viudo,2,39.81,alto
+50,5941,Empleado,Sin Historial,Superior,Casado,2,19.27,alto
+31,1386,Autónomo,nan,Superior,Casado,1,28.55,alto
+38,2866,Jubilado,Regular,Media,Casado,1,27.9,medio
+65,4788,Empleado,Regular,Superior,Casado,4,31.82,alto
+37,5490,Empleado,Malo,Postgrado,Viudo,2,54.94,medio
+25,4124,Empleado,Bueno,Superior,Casado,2,26.39,medio
+24,8340,Jubilado,Regular,Superior,Divorciado,2,,medio
+84,3850,Autónomo,Regular,Básica,Casado,3,37.2,medio
+34,5415,Empleado,Malo,Superior,Viudo,2,51.28,alto
+50,7679,Estudiante,Bueno,Media,Casado,1,24.92,bajo
+65,6819,Jubilado,Bueno,Superior,Divorciado,2,40.44,medio
+93,9328,Estudiante,Sin Historial,Postgrado,Casado,1,29.11,alto
+76,8378,Jubilado,Bueno,Superior,Soltero,2,5.0,medio
+103,9442,Empleado,Regular,Básica,Casado,2,13.65,bajo
+39,1333,Estudiante,Bueno,Media,Casado,2,38.74,alto
+47,4150,Autónomo,Bueno,Superior,Viudo,2,37.74,bajo
+55,6766,Estudiante,Bueno,Superior,Viudo,2,10.58,bajo
+68,2711,Estudiante,Bueno,Postgrado,Divorciado,1,,medio
+71,4853,Estudiante,Sin Historial,Postgrado,Soltero,0,37.55,alto
+25,6212,Autónomo,Bueno,Superior,Divorciado,2,29.48,medio
+44,7479,Empleado,nan,Media,Casado,0,40.93,medio
+44,5408,Autónomo,Regular,Media,Casado,0,38.89,medio
+38,9977,Desempleado,Regular,Media,Casado,2,29.47,bajo
+47,7715,Jubilado,Regular,Media,Soltero,1,22.34,bajo
+45,8942,Empleado,Regular,Superior,Casado,0,45.64,medio
+81,1762,Empleado,Malo,Superior,Casado,0,36.95,alto
+86,7101,Empleado,Bueno,Superior,Soltero,1,9.28,bajo
+78,7674,Estudiante,Regular,Básica,Divorciado,1,33.31,medio
+65,6122,Estudiante,Sin Historial,Media,Casado,3,12.73,medio
+36,481,Empleado,Sin Historial,Media,Casado,2,15.53,alto
+21,153,Autónomo,Sin Historial,Media,Casado,1,20.22,alto
+52,7617,Estudiante,Regular,Postgrado,Casado,1,30.67,medio
+81,1524,Estudiante,Malo,Básica,Casado,4,35.62,alto
+66,2120,Autónomo,Regular,Superior,Soltero,2,23.87,alto
+34,2343,Autónomo,Regular,Media,Soltero,1,24.52,alto
+61,5136,Autónomo,Bueno,Postgrado,Soltero,1,22.45,bajo
+109,5760,Empleado,Regular,Superior,Casado,1,45.71,medio
+47,1240,Autónomo,Bueno,Media,Divorciado,0,5.0,alto
+110,60,Autónomo,Bueno,Superior,Casado,3,25.37,alto
+63,9130,Jubilado,Sin Historial,Superior,Soltero,2,,alto
+23,1639,Autónomo,Bueno,Postgrado,Divorciado,0,37.76,alto
+54,6185,Estudiante,Bueno,Media,Casado,5,49.0,medio
+41,7970,Empleado,Bueno,Postgrado,Casado,0,5.0,bajo
+110,1252,Autónomo,Sin Historial,Postgrado,Divorciado,1,11.37,medio
+63,4203,Empleado,Regular,Postgrado,Casado,3,37.71,medio
+70,8363,Empleado,Regular,Superior,Soltero,1,53.26,medio
+77,9650,Estudiante,Sin Historial,Superior,Casado,2,12.88,alto
+80,3549,Desempleado,Sin Historial,Superior,Soltero,2,24.18,alto
+102,4197,Empleado,Bueno,Superior,Casado,1,36.02,medio
+49,7009,Empleado,Malo,Superior,Casado,3,8.21,medio
+104,6667,Estudiante,Malo,Superior,Soltero,1,37.83,alto
+50,2322,Empleado,Malo,Superior,Casado,2,5.0,alto
+84,9828,Autónomo,Bueno,Superior,Casado,2,37.38,medio
+35,4090,Estudiante,Sin Historial,Postgrado,Casado,2,15.07,alto
+42,6960,Autónomo,Regular,Media,Casado,0,23.29,medio
+71,3004,Empleado,Bueno,Postgrado,Casado,1,39.78,bajo
+75,5136,Empleado,Regular,Superior,Casado,4,36.71,medio
+84,329,Estudiante,Bueno,Postgrado,Viudo,0,29.88,alto
+63,3640,Autónomo,Bueno,Superior,Casado,1,44.54,medio
+41,7982,Empleado,Malo,Media,Soltero,0,4.5,medio
+49,4107,Estudiante,Bueno,Postgrado,Casado,2,33.07,bajo
+64,1341,Empleado,Regular,Media,Casado,4,18.15,alto
+103,8407,Estudiante,Regular,Postgrado,Viudo,3,43.77,bajo
+40,338,Empleado,Bueno,Superior,Casado,0,40.31,medio
+83,5895,Desempleado,nan,Superior,Viudo,1,40.85,medio
+44,2708,Empleado,Bueno,Media,Casado,0,54.68,alto
+19,1750,Empleado,Bueno,Superior,Soltero,1,46.9,medio
+107,5604,Empleado,Bueno,Media,Soltero,3,27.64,medio
+34,2421,Empleado,Bueno,Básica,Divorciado,0,29.98,alto
+50,7119,Jubilado,Bueno,Media,Soltero,3,,alto
+26,8901,Desempleado,Malo,Básica,Soltero,2,32.04,alto
+60,5319,Empleado,nan,Postgrado,Casado,2,40.58,bajo
+65,6609,Empleado,Bueno,Postgrado,Casado,1,5.0,bajo
+56,5387,Estudiante,Malo,Media,Viudo,2,58.21,medio
+110,3993,Jubilado,Malo,Superior,Casado,1,30.92,alto
+59,8680,Autónomo,Sin Historial,Media,Casado,1,5.66,alto
+43,8044,Empleado,Regular,Superior,Divorciado,5,16.29,medio
+67,8238,Empleado,Bueno,Postgrado,Casado,2,5.0,bajo
+42,4873,Autónomo,Bueno,Postgrado,Viudo,1,13.65,bajo
+41,4806,Empleado,Malo,Superior,Soltero,2,27.87,alto
+30,8592,Autónomo,Sin Historial,Superior,Soltero,0,52.72,alto
+77,5913,Empleado,Bueno,Media,Divorciado,0,36.16,medio
+24,7124,Estudiante,Regular,Postgrado,Casado,2,33.49,bajo
+74,3157,Empleado,Sin Historial,Básica,Casado,2,12.97,medio
+53,390,Autónomo,Sin Historial,Superior,Soltero,1,17.63,medio
+62,4430,Autónomo,nan,Superior,Casado,0,18.8,alto
+37,8820,Autónomo,Malo,Superior,Soltero,1,19.41,alto
+82,7686,Empleado,Regular,Media,Viudo,1,24.73,alto
+25,4232,Autónomo,Regular,Postgrado,Soltero,0,25.86,alto
+33,8007,Autónomo,Malo,Media,Casado,1,24.91,alto
+31,1521,Autónomo,Bueno,Superior,Viudo,0,,alto
+93,9018,Autónomo,Regular,Media,Soltero,1,32.03,medio
+104,1500,Autónomo,Malo,Media,Soltero,0,25.28,alto
+32,6737,Estudiante,Bueno,Superior,Casado,5,6.07,bajo
+109,3294,Empleado,Malo,Superior,Viudo,4,30.52,alto
+83,5085,Estudiante,Regular,Media,Soltero,3,28.25,bajo
+49,2419,Autónomo,nan,Media,Divorciado,1,6.31,alto
+104,9126,Empleado,Bueno,Superior,Divorciado,1,21.13,medio
+80,3042,Empleado,Bueno,Superior,Casado,0,38.96,alto
+103,4497,Empleado,Malo,Postgrado,Soltero,1,12.95,alto
+68,1466,Estudiante,Bueno,Básica,Divorciado,3,11.37,medio
+42,3561,Estudiante,Malo,Media,Casado,2,25.13,alto
+75,614,Estudiante,Malo,Media,Divorciado,0,39.34,medio
+80,5392,Autónomo,Bueno,Básica,Viudo,1,57.15,alto
+79,7693,Empleado,Regular,Superior,Soltero,3,39.88,medio
+39,9374,Empleado,Regular,Superior,Soltero,2,46.27,medio
+75,3223,Empleado,Regular,Media,Divorciado,1,35.2,bajo
+75,7138,Empleado,Sin Historial,Media,Divorciado,2,19.72,medio
+103,2667,Empleado,Sin Historial,Básica,Casado,1,39.78,alto
+66,7980,Empleado,Malo,Postgrado,Casado,2,28.72,medio
+69,130,Autónomo,Malo,Postgrado,Soltero,2,35.66,alto
+59,2983,Estudiante,Regular,Media,Soltero,0,15.81,bajo
+87,4278,Desempleado,Sin Historial,Media,Soltero,2,37.0,medio
+32,7126,Jubilado,Malo,Postgrado,Soltero,1,28.19,alto
+71,8230,Autónomo,Malo,Postgrado,Casado,1,33.47,alto
+77,7694,Empleado,Sin Historial,Superior,Soltero,2,28.72,medio
+25,6640,Autónomo,Bueno,Básica,Casado,1,25.84,alto
+70,5468,Estudiante,Sin Historial,Básica,Soltero,1,37.27,medio
+77,920,Empleado,Bueno,Superior,Soltero,0,23.91,medio
+22,7564,Empleado,Bueno,Media,Casado,1,6.17,medio
+85,8684,Estudiante,Bueno,Básica,Casado,2,1.89,bajo
+23,9323,Empleado,nan,Superior,Soltero,1,32.77,medio
+64,8502,Autónomo,Sin Historial,Básica,Soltero,3,23.29,medio
+72,8930,Autónomo,Malo,Superior,Casado,2,4.06,alto
+57,3241,Empleado,Malo,Media,Viudo,0,31.6,alto
+69,545,Empleado,Regular,Básica,Soltero,0,28.59,alto
+33,4346,Empleado,Sin Historial,Superior,Viudo,2,22.51,alto
+30,9996,Empleado,Regular,Media,Soltero,3,33.7,medio
+47,3810,Empleado,Regular,Postgrado,Soltero,0,49.73,alto
+36,7206,Estudiante,Bueno,Superior,Divorciado,2,49.27,bajo
+34,9005,Empleado,Malo,Media,Soltero,2,32.16,alto
+80,2032,Autónomo,Malo,Superior,Soltero,2,28.73,medio
+36,8436,Empleado,Regular,Media,Casado,0,32.37,bajo
+109,271,Jubilado,Bueno,Postgrado,Soltero,2,34.64,alto
+75,3511,Empleado,Sin Historial,Media,Casado,2,25.98,alto
+72,1771,Empleado,Bueno,Superior,Casado,0,32.62,medio
+107,9454,Jubilado,Malo,Básica,Casado,0,6.4,medio
+107,4361,Estudiante,nan,Superior,Casado,1,31.22,medio
+79,7069,Empleado,Regular,Postgrado,Viudo,1,37.15,bajo
+40,920,Estudiante,Bueno,Postgrado,Casado,1,22.65,alto
+26,8190,Autónomo,Malo,Media,Soltero,1,28.57,alto
+29,3430,Autónomo,Sin Historial,Media,Divorciado,2,13.33,alto
+18,4435,Empleado,Regular,Postgrado,Soltero,3,11.25,medio
+75,3760,Empleado,nan,Postgrado,Casado,1,33.16,bajo
+18,2050,Estudiante,Bueno,Básica,Soltero,3,19.06,medio
+51,1165,Autónomo,Regular,Superior,Soltero,2,3.35,alto
+65,8567,Empleado,Malo,Media,Soltero,3,13.32,alto
+106,2033,Estudiante,Sin Historial,Postgrado,Divorciado,2,15.5,alto
+18,6467,Estudiante,Bueno,Básica,Viudo,4,41.62,alto
+33,145,Empleado,Sin Historial,Media,Soltero,2,32.69,medio
+78,4388,Autónomo,Regular,Superior,Casado,1,16.93,alto
+81,7832,Empleado,Regular,Básica,Soltero,1,21.18,medio
+80,8623,Estudiante,Bueno,Superior,Casado,0,49.68,bajo
+86,8896,Autónomo,Sin Historial,Superior,Divorciado,1,44.04,alto
+39,8173,Desempleado,Bueno,Media,Casado,1,13.23,bajo
+110,2632,Empleado,Bueno,Media,Casado,3,,medio
+84,4494,Empleado,Bueno,Superior,Divorciado,1,28.79,medio
+93,8056,Empleado,Sin Historial,Media,Soltero,0,41.99,medio
+43,7511,Empleado,Malo,Superior,Casado,2,27.55,medio
+33,9155,Empleado,Malo,Postgrado,Soltero,0,47.79,alto
+68,1828,Jubilado,Bueno,Superior,Divorciado,0,12.61,alto
+103,9130,Empleado,Malo,Media,Casado,2,26.17,alto
+74,4805,Empleado,Regular,Media,Divorciado,2,48.25,medio
+46,806,Estudiante,Sin Historial,Media,Casado,1,5.0,alto
+95,9655,Empleado,Sin Historial,Media,Divorciado,1,29.31,medio
+109,7486,Estudiante,Bueno,Superior,Divorciado,0,24.1,alto
+86,8202,Empleado,Malo,Superior,Casado,1,40.27,alto
+64,1868,Autónomo,Bueno,Básica,Soltero,1,46.05,medio
+79,7878,Empleado,Regular,Básica,Casado,1,40.95,medio
+86,5690,Empleado,Bueno,Media,Soltero,4,33.62,medio
+93,7827,Jubilado,Bueno,Superior,Soltero,2,30.61,medio
+33,5429,Empleado,Regular,Media,Soltero,2,24.86,medio
+107,9076,Autónomo,Malo,Superior,Casado,1,33.15,medio
+107,3564,Empleado,Bueno,Media,Casado,5,51.89,alto
+65,1389,Empleado,Malo,Postgrado,Casado,1,17.54,alto
+102,7274,Jubilado,Regular,Postgrado,Casado,3,23.97,medio
+56,824,Empleado,Bueno,Media,Soltero,1,28.87,medio
+50,2265,Autónomo,Malo,Media,Divorciado,2,45.01,alto
+40,936,Desempleado,Bueno,Superior,Soltero,2,33.35,medio
+27,6402,Autónomo,Regular,Media,Soltero,0,44.75,bajo
+86,3845,Jubilado,Malo,Superior,Viudo,1,45.51,alto
+51,1796,Empleado,Bueno,Postgrado,Soltero,3,38.88,alto
+69,8245,Empleado,Bueno,Superior,Viudo,2,14.04,medio
+27,7214,Empleado,Regular,Postgrado,Soltero,2,54.92,alto
+36,726,Estudiante,Sin Historial,Media,Casado,2,51.19,medio
+75,2736,Desempleado,Malo,Media,Casado,0,30.95,alto
+18,1913,Empleado,Malo,Superior,Soltero,4,9.27,alto
+86,9788,Autónomo,Malo,Media,Casado,0,6.59,medio
+21,7657,Empleado,Bueno,Superior,Casado,2,33.81,bajo
+33,2466,Autónomo,Regular,Media,Soltero,1,19.47,medio
+41,9041,Autónomo,Malo,Básica,Soltero,0,4.24,alto
+97,7312,Desempleado,Bueno,Postgrado,Soltero,0,6.31,medio
+19,8194,Autónomo,Bueno,Media,Casado,2,22.95,bajo
+109,7906,Empleado,Bueno,Postgrado,Casado,2,32.92,bajo
+49,4876,Empleado,Regular,Postgrado,Soltero,0,51.09,alto
+108,7287,Empleado,nan,Superior,Viudo,0,37.26,medio
+101,892,Empleado,Bueno,Superior,Soltero,2,24.28,medio
+41,4675,Empleado,Regular,Superior,Viudo,2,35.7,medio
+29,1933,Jubilado,Bueno,Postgrado,Divorciado,1,34.36,alto
+67,1380,Autónomo,nan,Media,Soltero,2,41.09,alto
+52,1290,Autónomo,Bueno,Superior,Casado,1,29.4,alto
+50,1640,Empleado,Regular,Superior,Soltero,3,45.54,alto
+50,7490,Jubilado,Malo,Superior,Soltero,1,42.37,alto
+78,9179,Estudiante,Malo,Superior,Soltero,1,31.24,medio
+68,1218,Empleado,Regular,Media,Soltero,5,28.21,alto
+60,5016,Estudiante,Bueno,Superior,Soltero,1,43.8,medio
+29,6881,Autónomo,Regular,Postgrado,Casado,1,19.3,medio
+84,9547,Empleado,Bueno,Media,Soltero,2,7.4,bajo
+82,9752,Autónomo,Bueno,Postgrado,Casado,0,7.32,bajo
+50,9610,Autónomo,Regular,Superior,Divorciado,1,18.05,bajo
+57,954,Empleado,Bueno,Postgrado,Casado,0,39.89,alto
+91,9175,Jubilado,Bueno,Superior,Casado,0,23.66,alto
+60,7291,Estudiante,Malo,Superior,Soltero,1,33.07,alto
+61,974,Autónomo,nan,Básica,Soltero,3,22.57,alto
+46,4133,Autónomo,Malo,Postgrado,Soltero,2,22.69,alto
+30,5370,Empleado,Bueno,Básica,Casado,0,14.62,medio
+29,3972,Autónomo,Bueno,Postgrado,Soltero,2,28.62,bajo
+63,5295,Autónomo,nan,Postgrado,Casado,1,27.37,alto
+19,9105,Empleado,Bueno,Media,Viudo,3,36.19,bajo
+52,8228,Autónomo,Bueno,Media,Viudo,2,34.32,medio
+104,9903,Estudiante,Regular,Superior,Soltero,1,27.04,medio
+98,3020,Autónomo,Malo,Media,Casado,0,7.41,alto
+107,8987,Empleado,Malo,Postgrado,Soltero,3,46.06,medio
+25,4036,Estudiante,Bueno,Media,Casado,3,28.72,medio
+110,5068,Empleado,Bueno,Media,Soltero,2,31.19,bajo
+43,5233,Empleado,nan,Postgrado,Casado,2,54.01,alto
+91,9516,Empleado,Bueno,Superior,Viudo,0,43.62,medio
+107,317,Empleado,Malo,Postgrado,Casado,0,36.7,alto
+51,2396,Estudiante,Malo,Media,Soltero,1,29.97,alto
+24,2162,Autónomo,Malo,Superior,Soltero,1,29.83,medio
+85,2745,Empleado,Bueno,Superior,Soltero,1,33.6,medio
+75,1591,Jubilado,Bueno,Superior,Casado,1,,medio
+92,6183,Jubilado,Regular,Superior,Viudo,2,55.67,alto
+46,3930,Jubilado,Sin Historial,Superior,Soltero,1,67.1,medio
+53,1312,Empleado,Sin Historial,Superior,Soltero,2,34.35,alto
+106,9477,Autónomo,Bueno,Media,Casado,0,5.0,medio
+38,4311,Desempleado,Bueno,Superior,Soltero,2,15.72,bajo
+53,7314,Estudiante,Sin Historial,Media,Soltero,1,57.17,medio
+27,2383,Empleado,Malo,Superior,Casado,1,40.78,alto
+90,3239,Empleado,Sin Historial,Media,Casado,3,36.39,medio
+41,2139,Autónomo,Bueno,Superior,Divorciado,1,27.5,alto
+81,1704,Jubilado,Regular,Superior,Casado,2,12.16,alto
+66,6924,Autónomo,Malo,Media,Casado,0,55.17,alto
+53,362,Autónomo,Malo,Básica,Soltero,1,17.65,alto
+99,2604,Empleado,Regular,Media,Divorciado,1,40.94,alto
+41,9908,Autónomo,Bueno,Superior,Casado,1,10.49,bajo
+40,4286,Estudiante,Regular,Postgrado,Soltero,2,26.77,medio
+79,3738,Empleado,Bueno,Básica,Casado,1,44.89,bajo
+54,2469,Estudiante,Regular,Superior,Casado,2,26.25,alto
+29,4795,Desempleado,nan,Media,Casado,2,24.47,bajo
+72,6150,Empleado,Regular,Superior,Divorciado,2,30.16,medio
+30,556,Autónomo,Sin Historial,Postgrado,Casado,1,9.96,alto
+40,9017,Empleado,Bueno,Media,Casado,1,7.14,bajo
+106,2808,Estudiante,Malo,Superior,Soltero,0,40.71,medio
+47,5150,Autónomo,nan,Básica,Divorciado,1,23.67,bajo
+34,7561,Autónomo,Bueno,Básica,Casado,0,40.6,alto
+79,2719,Estudiante,Bueno,Media,Soltero,1,46.77,medio
+101,6506,Empleado,Regular,Básica,Casado,2,47.98,medio
+106,3741,Jubilado,Bueno,Superior,Soltero,1,5.68,bajo
+103,9766,Autónomo,Malo,Superior,Soltero,0,19.53,alto
+30,3998,Empleado,Sin Historial,Superior,Soltero,1,38.06,alto
+76,2403,Autónomo,Regular,Media,Casado,2,38.3,alto
+36,8780,Estudiante,Bueno,Media,Casado,2,63.74,alto
+66,9739,Empleado,Regular,Superior,Casado,0,16.39,medio
+29,294,Jubilado,Malo,Postgrado,Casado,2,47.52,medio
+78,5343,Jubilado,Bueno,Básica,Casado,2,35.58,bajo
+36,9882,Empleado,Regular,Postgrado,Divorciado,1,,medio
+93,1136,Desempleado,Malo,Superior,Viudo,0,21.78,alto
+26,2064,Empleado,Malo,Superior,Viudo,1,33.94,alto
+88,7009,Empleado,Bueno,Superior,Divorciado,2,4.43,bajo
+45,4543,Empleado,Malo,Básica,Soltero,2,5.0,alto
+95,1007,Jubilado,Bueno,Básica,Soltero,3,3.58,alto
+69,5445,Autónomo,Bueno,Superior,Casado,2,33.89,alto
+100,5352,Empleado,Sin Historial,Media,Soltero,1,22.73,medio
+33,9439,Empleado,Malo,Postgrado,Soltero,0,20.7,alto
+86,1435,Autónomo,Bueno,Superior,Soltero,2,21.22,alto
+29,571,Empleado,Bueno,Media,Divorciado,0,8.64,alto
+42,2382,Jubilado,Bueno,Superior,Casado,2,23.15,medio
+69,9437,Estudiante,Bueno,Media,Casado,4,2.69,bajo
+102,5084,Autónomo,Bueno,Superior,Viudo,2,47.81,medio
+70,277,Desempleado,Bueno,Superior,Casado,0,55.38,alto
+40,7059,Empleado,Regular,Postgrado,Soltero,2,5.0,medio
+33,1887,Desempleado,Malo,Superior,Viudo,1,22.96,medio
+74,1265,Autónomo,Malo,Superior,Soltero,1,23.94,alto
+56,7491,Autónomo,Malo,Superior,Soltero,2,27.38,alto
+70,1040,Empleado,Bueno,Postgrado,Casado,3,45.02,alto
+59,9109,Jubilado,nan,Media,Casado,0,23.01,medio
+75,8073,Empleado,Sin Historial,Básica,Divorciado,4,28.68,medio
+56,9077,Empleado,Sin Historial,Media,Soltero,1,74.69,medio
+31,2752,Empleado,Sin Historial,Media,Soltero,0,28.33,alto
+22,8213,Autónomo,Sin Historial,Superior,Casado,0,56.49,alto
+52,4569,Autónomo,Regular,Superior,Casado,2,37.53,medio
+104,6353,Estudiante,Bueno,Superior,Viudo,0,21.69,bajo
+110,2353,Jubilado,Malo,Básica,Casado,4,19.19,alto
+92,7437,Empleado,Malo,Superior,Soltero,1,29.89,alto
+35,4799,Estudiante,Malo,Media,Casado,0,13.1,alto
+93,686,Empleado,Regular,Superior,Soltero,3,17.04,alto
+26,8476,Jubilado,Bueno,Superior,Viudo,1,23.65,medio
+91,4811,Estudiante,Regular,Media,Soltero,1,,bajo
+75,8954,Autónomo,Sin Historial,Media,Casado,1,57.39,alto
+34,5346,Estudiante,Regular,Básica,Soltero,1,22.73,bajo
+24,5043,Empleado,Regular,Postgrado,Divorciado,2,36.92,medio
+63,2428,Autónomo,Bueno,Postgrado,Soltero,0,5.58,alto
+30,5126,Estudiante,Regular,Superior,Divorciado,2,,bajo
+57,8220,Autónomo,Sin Historial,Media,Soltero,4,4.17,alto
+59,9098,Empleado,Malo,Superior,Divorciado,0,41.98,medio
+26,7813,Autónomo,Malo,Superior,Soltero,2,28.79,alto
+67,9645,Estudiante,Regular,Superior,Casado,1,28.19,medio
+44,3356,Empleado,Malo,Media,Casado,2,25.5,alto
+83,8707,Empleado,Bueno,Básica,Casado,1,,medio
+22,7266,Estudiante,Malo,Superior,Viudo,2,11.28,alto
+46,6540,Estudiante,Regular,Media,Divorciado,2,42.55,medio
+54,38,Empleado,Regular,Media,Soltero,0,30.18,alto
+55,3342,Empleado,Malo,Básica,Casado,3,25.39,alto
+100,9078,Empleado,Sin Historial,Superior,Casado,0,36.65,alto
+25,2844,Empleado,Bueno,Postgrado,Divorciado,3,31.52,medio
+82,1098,Autónomo,Sin Historial,Postgrado,Soltero,2,18.11,alto
+103,7027,Estudiante,Bueno,Superior,Casado,1,66.91,alto
+34,1823,Autónomo,Regular,Superior,Soltero,5,,medio
+88,3155,Autónomo,Bueno,Básica,Casado,0,31.91,bajo
+106,3093,Empleado,Bueno,Superior,Casado,1,22.3,medio
+62,5658,Estudiante,Regular,Media,Soltero,1,44.29,alto
+21,3778,Autónomo,Bueno,Superior,Casado,0,18.19,medio
+53,2896,Desempleado,Regular,Media,Viudo,1,16.92,alto
+87,988,Autónomo,Sin Historial,Media,Casado,1,55.4,medio
+48,4116,Empleado,Bueno,Básica,Casado,1,30.46,bajo
+36,6446,Autónomo,Malo,Media,Casado,2,18.55,alto
+78,4179,Empleado,Regular,Básica,Divorciado,2,30.09,medio
+71,1682,Autónomo,Malo,Media,Soltero,1,42.75,alto
+56,5626,Empleado,Bueno,Postgrado,Soltero,1,39.32,bajo
+108,7424,Empleado,Bueno,Superior,Casado,2,44.61,medio
+91,933,Jubilado,Bueno,Superior,Casado,0,11.26,medio
+107,3598,Empleado,Bueno,Postgrado,Soltero,0,44.24,medio
+36,1980,Estudiante,Bueno,Postgrado,Divorciado,2,27.31,medio
+56,3056,Empleado,Malo,Superior,Divorciado,1,31.34,alto
+84,8984,Autónomo,Sin Historial,Postgrado,Casado,1,48.14,alto
+62,791,Autónomo,Sin Historial,Media,Soltero,1,40.54,alto
+30,5390,Autónomo,Malo,Media,Viudo,0,35.27,alto
+109,6635,Empleado,Bueno,Superior,Casado,0,0.24,bajo
+75,2255,Empleado,Bueno,Superior,Divorciado,2,29.32,medio
+37,3610,Empleado,Bueno,Superior,Casado,0,18.23,bajo
+109,1607,Empleado,Bueno,Media,Viudo,0,40.67,alto
+89,5179,Autónomo,Regular,Media,Divorciado,1,44.86,bajo
+78,6573,Jubilado,Regular,Superior,Viudo,3,25.47,medio
+56,984,Jubilado,Regular,Media,Soltero,0,19.99,medio
+18,5776,Estudiante,Regular,Superior,Casado,3,53.34,medio
+20,3676,Estudiante,Sin Historial,Superior,Viudo,3,20.95,alto
+94,3380,Autónomo,Malo,Superior,Casado,2,12.08,alto
+109,8711,Empleado,Bueno,Superior,Casado,1,17.51,bajo
+79,8782,Jubilado,Sin Historial,Postgrado,Soltero,1,,medio
+80,1050,Autónomo,nan,Superior,Divorciado,2,17.08,alto
+42,3633,Autónomo,Bueno,Superior,Viudo,1,42.68,bajo
+73,6342,Empleado,Regular,Superior,Casado,3,5.0,bajo
+50,959,Empleado,Regular,Media,Divorciado,1,16.76,alto
+55,6059,Autónomo,Sin Historial,Básica,Soltero,1,29.29,medio
+23,8884,Jubilado,Sin Historial,Media,Casado,1,,medio
+75,5655,Autónomo,Bueno,Superior,Casado,3,55.38,alto
+61,4473,Empleado,Regular,Superior,Casado,2,53.18,medio
+62,2946,Desempleado,Regular,Postgrado,Casado,0,5.99,bajo
+49,7725,Empleado,Regular,Media,Viudo,3,1.38,medio
+62,526,Empleado,Bueno,Media,Soltero,2,30.37,alto
+78,3224,Empleado,Sin Historial,Postgrado,Soltero,2,19.9,alto
+64,1875,Estudiante,Malo,Media,Viudo,3,12.12,alto
+38,1763,Jubilado,Sin Historial,Superior,Casado,2,30.24,medio
+97,8712,Empleado,Sin Historial,Superior,Divorciado,1,33.46,alto
+102,5797,Jubilado,Malo,Superior,Soltero,3,17.42,alto
+92,9208,Empleado,Regular,Básica,Divorciado,3,20.64,medio
+53,7099,Jubilado,Malo,Básica,Casado,1,18.57,alto
+36,5109,Estudiante,Bueno,Media,Viudo,3,23.83,alto
+37,6644,Estudiante,Malo,Superior,Casado,2,38.12,medio
+74,116,Empleado,Bueno,Superior,Casado,2,13.83,alto
+35,2433,Desempleado,Malo,Media,Divorciado,2,20.39,alto
+64,5463,Estudiante,Bueno,Superior,Casado,2,24.01,medio
+66,583,Empleado,Bueno,Postgrado,Soltero,4,29.9,alto
+31,8586,Estudiante,Bueno,Básica,Soltero,1,,medio
+32,3788,Empleado,Bueno,Superior,Soltero,1,60.63,alto
+48,4167,Jubilado,Malo,Superior,Casado,1,38.58,medio
+18,8465,Empleado,Malo,Media,Casado,2,38.94,alto
+71,1389,Estudiante,Regular,Media,Casado,0,26.0,medio
+20,8357,Autónomo,Bueno,Superior,Soltero,1,15.3,bajo
+33,9759,Empleado,Bueno,Postgrado,Casado,0,22.08,medio
+104,6154,Empleado,Bueno,Postgrado,Casado,4,19.35,medio
+74,5420,Empleado,Bueno,Superior,Casado,2,,medio
+92,8920,Autónomo,Sin Historial,Superior,Casado,4,5.23,medio
+29,2043,Empleado,Bueno,Media,Soltero,2,38.89,alto
+91,4197,Autónomo,Regular,Superior,Divorciado,1,28.24,medio
+33,3496,Empleado,Bueno,Superior,Casado,1,41.0,alto
+89,778,Empleado,Bueno,Media,Soltero,3,19.14,alto
+93,213,Estudiante,Regular,Superior,Soltero,3,16.48,medio
+41,3762,Empleado,Malo,Superior,Soltero,1,23.9,medio
+45,9768,Jubilado,Bueno,Media,Soltero,0,23.54,medio
+25,6731,Jubilado,Bueno,Postgrado,Soltero,2,42.1,medio
+109,3117,Autónomo,Regular,Básica,Soltero,3,,medio
+53,5791,Autónomo,Bueno,Media,Casado,2,58.58,alto
+107,8783,Jubilado,Bueno,Básica,Soltero,0,22.57,bajo
+25,2720,Empleado,nan,Superior,Soltero,0,5.0,medio
+75,8905,Empleado,Malo,Superior,Casado,2,23.86,alto
+77,9127,Empleado,Regular,Media,Casado,0,33.46,bajo
+67,6047,Estudiante,Regular,Superior,Viudo,1,40.72,medio
+45,8032,Empleado,Regular,Media,Soltero,1,34.55,bajo
+109,1,Autónomo,Regular,Superior,Soltero,0,22.56,alto
+58,6368,Desempleado,Malo,Superior,Viudo,1,55.71,medio
+81,1949,Jubilado,Malo,Superior,Soltero,1,14.49,alto
+44,6732,Autónomo,Bueno,Postgrado,Soltero,2,25.88,medio
+80,7833,Empleado,Regular,Media,Divorciado,2,13.8,medio
+34,917,Estudiante,Regular,Media,Divorciado,0,30.29,alto
+90,3174,Autónomo,Sin Historial,Superior,Soltero,3,53.84,medio
+50,7014,Empleado,Malo,Postgrado,Soltero,0,27.89,alto
+101,89,Empleado,Regular,Media,Casado,1,27.98,medio
+94,1709,Jubilado,Bueno,Básica,Viudo,2,4.56,alto
+109,3041,Autónomo,Malo,Media,Soltero,3,25.7,alto
+46,105,Estudiante,Bueno,Superior,Casado,0,47.26,alto
+30,9078,Jubilado,Bueno,Media,Divorciado,1,26.25,bajo
+63,8619,Autónomo,Bueno,Superior,Soltero,1,25.23,medio
+52,1895,Autónomo,Malo,Postgrado,Casado,1,46.59,alto
+23,6090,Empleado,Bueno,Superior,Soltero,1,25.3,alto
+99,8508,Empleado,Regular,Media,Soltero,1,49.38,medio
+86,6082,Empleado,Sin Historial,Superior,Divorciado,1,10.73,alto
+64,634,Estudiante,Bueno,Media,Casado,3,40.17,alto
+42,1925,Autónomo,Regular,Postgrado,Divorciado,0,54.69,alto
+83,2056,Jubilado,Regular,Superior,Soltero,2,45.12,medio
+27,6917,Empleado,Bueno,Media,Casado,1,1.99,medio
+73,3144,Autónomo,Malo,Superior,Viudo,1,20.43,alto
+47,9631,Autónomo,Bueno,Superior,Soltero,3,26.37,medio
+22,552,Autónomo,Regular,Superior,Casado,2,45.15,alto
+50,8907,Estudiante,Regular,Básica,Soltero,0,10.03,medio
+82,5383,Empleado,Malo,Postgrado,Divorciado,0,14.72,alto
+35,3911,Autónomo,Malo,Postgrado,Casado,0,5.92,alto
+66,9905,Empleado,Bueno,Superior,Casado,1,17.61,bajo
+28,3389,Empleado,Bueno,Postgrado,Casado,1,11.23,bajo
+102,9299,Autónomo,Malo,Media,Casado,3,53.97,alto
+43,8442,Autónomo,Regular,Superior,Divorciado,1,20.29,alto
+80,2430,Desempleado,Sin Historial,Superior,Soltero,1,40.36,alto
+106,458,Autónomo,Sin Historial,Superior,Casado,2,30.27,medio
+103,207,Estudiante,Sin Historial,Superior,Casado,2,30.06,alto
+76,899,Autónomo,Regular,Media,Casado,1,21.13,alto
+44,21,Autónomo,Bueno,Media,Viudo,3,41.55,alto
+66,8601,Empleado,Malo,Media,Casado,0,32.32,alto
+94,894,Empleado,Regular,Media,Viudo,2,31.45,alto
+50,514,Empleado,Bueno,Superior,Soltero,3,21.1,alto
+18,7294,Autónomo,Sin Historial,Media,Casado,3,23.55,alto
+38,4904,Empleado,Sin Historial,Básica,Divorciado,2,38.83,alto
+72,7867,Empleado,Regular,Superior,Soltero,2,33.45,medio
+23,4109,Empleado,Bueno,Superior,Soltero,3,31.85,bajo
+109,7179,Desempleado,Regular,Postgrado,Viudo,1,18.69,bajo
+98,1560,Empleado,Sin Historial,Superior,Casado,0,59.16,alto
+86,1266,Autónomo,Sin Historial,Media,Casado,1,22.8,alto
+22,3638,Empleado,Bueno,Postgrado,Soltero,1,29.55,medio
+20,8941,Autónomo,Bueno,Superior,Casado,1,27.19,medio
+70,3427,Empleado,Sin Historial,Básica,Casado,3,59.32,medio
+40,4780,Empleado,Regular,Superior,Casado,0,25.64,medio
+70,1927,Autónomo,Regular,Postgrado,Casado,2,24.26,alto
+54,2356,Empleado,nan,Media,Divorciado,1,31.77,alto
+91,4790,Empleado,Bueno,Media,Casado,2,19.6,bajo
+91,306,Empleado,Malo,Media,Soltero,0,31.67,medio
+100,7979,Empleado,Bueno,Media,Soltero,0,65.57,medio
+34,3665,Empleado,Regular,Superior,Soltero,2,34.5,medio
+102,7057,Empleado,Sin Historial,Superior,Casado,0,33.95,alto
+95,661,Estudiante,Regular,Básica,Divorciado,2,19.23,alto
+90,4644,Autónomo,nan,Postgrado,Casado,1,55.64,alto
+18,8503,Autónomo,Regular,Superior,Divorciado,2,59.09,alto
+68,2920,Empleado,Bueno,Superior,Divorciado,2,42.79,bajo
+62,9274,Jubilado,Bueno,Postgrado,Soltero,1,39.81,medio
+94,8946,Empleado,Regular,Básica,Soltero,2,26.48,medio
+21,6236,Empleado,Regular,Superior,Soltero,0,35.87,medio
+79,6078,Autónomo,Bueno,Superior,Casado,0,17.47,bajo
+82,352,Empleado,Regular,Postgrado,Divorciado,1,13.11,alto
+49,9094,Empleado,Regular,Superior,Divorciado,2,7.69,bajo
+51,7005,Autónomo,Malo,Media,Casado,1,,alto
+109,158,Jubilado,Malo,Postgrado,Soltero,0,9.32,alto
+89,956,Autónomo,Malo,Media,Viudo,1,22.51,medio
+56,2071,Estudiante,Bueno,Postgrado,Viudo,1,29.08,medio
+43,8595,Desempleado,Bueno,Postgrado,Soltero,1,44.93,medio
+51,9579,Empleado,Malo,Media,Soltero,0,21.33,alto
+71,3453,Empleado,Regular,Superior,Casado,0,46.7,bajo
+20,6675,Empleado,Bueno,Básica,Viudo,1,44.09,medio
+67,955,Empleado,Sin Historial,Superior,Casado,1,13.93,alto
+29,6295,Empleado,Malo,Superior,Soltero,0,46.84,medio
+82,1712,Jubilado,Regular,Superior,Casado,1,25.75,alto
+71,4703,Estudiante,Bueno,Postgrado,Casado,0,22.52,medio
+22,6563,Autónomo,Malo,Superior,Soltero,1,25.81,alto
+74,9465,Empleado,Regular,Superior,Viudo,2,29.95,bajo
+34,5631,Estudiante,Malo,Postgrado,Casado,1,23.77,alto
+64,9633,Desempleado,Malo,Postgrado,Soltero,2,17.4,alto
+40,9989,Estudiante,Sin Historial,Básica,Casado,4,18.73,alto
+96,1394,Empleado,Regular,Postgrado,Casado,1,32.08,alto
+102,9461,Autónomo,Bueno,Básica,Soltero,1,27.59,bajo
+31,4732,Empleado,Malo,Postgrado,Soltero,2,37.91,alto
+83,3714,Empleado,Malo,Media,Casado,2,30.79,medio
+92,529,Empleado,Malo,Media,Casado,1,31.16,alto
+68,2958,Autónomo,Bueno,Superior,Casado,1,38.89,alto
+55,7904,Autónomo,Bueno,Superior,Casado,2,51.28,alto
+81,3591,Empleado,Sin Historial,Media,Viudo,2,51.89,medio
+55,6895,Empleado,Malo,Básica,Viudo,2,50.11,alto
+67,9131,Autónomo,Sin Historial,Superior,Casado,0,43.06,alto
+99,525,Empleado,Malo,Postgrado,Soltero,1,61.28,medio
+47,6477,Empleado,Regular,Media,Viudo,2,36.57,alto
+96,1,Empleado,Malo,Media,Casado,3,34.88,alto
+108,374,Estudiante,Sin Historial,Superior,Divorciado,1,63.66,medio
+68,4648,Empleado,Regular,Básica,Viudo,2,5.0,medio
+80,2365,Empleado,Malo,Postgrado,Casado,0,26.79,medio
+69,1525,Empleado,Bueno,Postgrado,Casado,1,48.79,alto
+55,1646,Jubilado,Regular,Superior,Viudo,3,44.7,alto
+105,13,Autónomo,Malo,Media,Soltero,0,68.48,alto
+96,4599,Autónomo,Bueno,Superior,Casado,2,31.61,medio
+47,2278,Empleado,Bueno,Superior,Casado,1,23.54,medio
+68,3155,Autónomo,Bueno,Postgrado,Soltero,3,25.02,medio
+98,8321,Empleado,Bueno,Superior,Soltero,0,34.77,medio
+22,3814,Autónomo,Bueno,Superior,Soltero,2,54.32,alto
+46,3216,Jubilado,Regular,Superior,Viudo,1,54.51,alto
+21,8219,Autónomo,Sin Historial,Superior,Casado,0,29.16,alto
+27,2113,Jubilado,Regular,Postgrado,Soltero,1,33.8,alto
+73,9444,Estudiante,Bueno,Superior,Soltero,2,,alto
+34,4356,Empleado,Bueno,Superior,Soltero,2,,medio
+91,5543,Jubilado,Malo,Media,Casado,1,45.69,alto
+34,4555,Empleado,Regular,Superior,Viudo,0,54.03,medio
+101,7062,Autónomo,Sin Historial,Superior,Divorciado,0,19.54,alto
+105,3374,Empleado,Malo,Media,Soltero,1,33.64,medio
+86,6430,Empleado,Malo,Básica,Soltero,3,26.35,medio
+51,3466,Empleado,Bueno,Superior,Casado,1,,medio
+23,3081,Empleado,Malo,Superior,Soltero,0,24.17,alto
+70,629,Autónomo,Bueno,Superior,Soltero,0,1.1,alto
+83,269,Autónomo,Sin Historial,Media,Soltero,2,45.06,alto
+94,5724,Empleado,Malo,Superior,Viudo,0,25.45,medio
+60,5897,Empleado,Bueno,Básica,Soltero,1,27.01,medio
+92,3432,Autónomo,Bueno,Superior,Casado,4,36.53,medio
+40,9472,Empleado,Bueno,Media,Divorciado,2,35.29,medio
+72,6276,Estudiante,Malo,Media,Casado,0,36.84,alto
+97,5895,Autónomo,Bueno,Media,Casado,2,5.55,bajo
+92,7115,Estudiante,Regular,Media,Casado,2,38.34,alto
+33,6656,Autónomo,Bueno,Básica,Soltero,4,1.36,bajo
+25,575,Empleado,Malo,Media,Divorciado,1,41.54,alto
+21,7029,Autónomo,Sin Historial,Superior,Soltero,1,46.78,alto
+21,6099,Empleado,Malo,Superior,Divorciado,0,9.47,medio
+73,9499,Empleado,Malo,Media,Soltero,1,34.93,alto
+42,3192,Estudiante,Bueno,Postgrado,Casado,0,45.86,alto
+84,3178,Empleado,Bueno,Media,Divorciado,4,23.26,medio
+84,6052,Estudiante,Malo,Superior,Casado,1,40.1,medio
+44,2734,Estudiante,Regular,Básica,Casado,0,5.0,bajo
+110,6116,Jubilado,Regular,Básica,Soltero,2,46.47,medio
+49,3568,Jubilado,Bueno,Superior,Casado,2,30.45,medio
+67,9847,Empleado,Bueno,Superior,Casado,0,26.13,medio
+78,9771,Empleado,Bueno,Postgrado,Soltero,3,44.76,medio
+68,2203,Autónomo,Sin Historial,Superior,Soltero,1,55.94,alto
+36,1390,Empleado,Bueno,Postgrado,Soltero,0,37.29,alto
+38,1742,Autónomo,Regular,Básica,Viudo,2,54.13,alto
+22,1925,Estudiante,Bueno,Básica,Soltero,0,6.7,medio
+99,619,Autónomo,Malo,Básica,Divorciado,2,39.99,alto
+109,1274,Empleado,Bueno,Media,Casado,1,28.02,medio
+59,956,Empleado,Sin Historial,Superior,Soltero,1,18.18,alto
+78,1939,Empleado,Sin Historial,Superior,Divorciado,0,1.07,alto
+39,3953,Empleado,Bueno,Básica,Soltero,1,39.18,medio
+38,968,Jubilado,Sin Historial,Postgrado,Soltero,2,43.13,alto
+87,9508,Empleado,nan,Postgrado,Casado,1,50.13,medio
+18,9235,Empleado,Sin Historial,Media,Casado,4,47.65,alto
+22,281,Empleado,Sin Historial,Básica,Soltero,0,18.42,medio
+29,6262,Autónomo,Bueno,Media,Casado,3,49.36,alto
+107,1058,Autónomo,Regular,Media,Divorciado,3,50.95,alto
+63,4293,Empleado,Bueno,Media,Casado,1,26.1,alto
+51,5178,Empleado,Bueno,Superior,Viudo,2,30.43,medio
+66,6980,Empleado,nan,Media,Viudo,1,15.99,alto
+95,9200,Empleado,Bueno,Media,Casado,0,52.21,medio
+107,1229,Autónomo,Malo,Postgrado,Casado,0,7.32,alto
+62,9227,Autónomo,Sin Historial,Superior,Divorciado,1,38.02,medio
+44,4585,Empleado,Sin Historial,Postgrado,Viudo,1,21.05,alto
+90,8467,Empleado,nan,Media,Soltero,0,13.38,medio
+43,2740,Desempleado,Bueno,Media,Casado,2,1.88,bajo
+64,2289,Autónomo,Bueno,Superior,Soltero,1,26.77,alto
+103,1239,Autónomo,Regular,Básica,Soltero,0,11.03,alto
+73,5370,Empleado,Bueno,Básica,Casado,0,30.85,bajo
+80,125,Autónomo,Bueno,Superior,Soltero,0,56.54,alto
+65,7473,Empleado,Regular,Superior,Casado,4,32.99,medio
+78,9400,Autónomo,Malo,Superior,Casado,2,,alto
+98,5342,Desempleado,Regular,Superior,Casado,3,15.27,medio
+43,7351,Empleado,Bueno,Superior,Casado,1,10.79,bajo
+53,6638,Empleado,Malo,Básica,Casado,2,14.59,medio
+18,6570,Empleado,Bueno,Media,Soltero,3,29.02,alto
+25,3249,Empleado,Bueno,Media,Casado,3,70.84,alto
+69,9110,Empleado,Malo,Básica,Casado,0,5.07,alto
+96,7595,Empleado,Malo,Postgrado,Casado,0,39.29,medio
+64,6294,Estudiante,Malo,Superior,Viudo,3,19.5,medio
+73,6527,Autónomo,Bueno,Superior,Soltero,0,26.64,medio
+103,5757,Empleado,Sin Historial,Media,Soltero,2,11.13,alto
+31,1969,Jubilado,Malo,Media,Soltero,2,43.19,medio
+107,891,Empleado,Regular,Media,Viudo,2,29.34,medio
+45,4470,Desempleado,Malo,Básica,Casado,3,46.31,alto
+104,7175,Empleado,Sin Historial,Media,Soltero,1,32.63,medio
+95,9556,Jubilado,Regular,Superior,Soltero,3,1.03,medio
+105,8320,Autónomo,Regular,Superior,Soltero,0,46.45,medio
+19,9206,Estudiante,nan,Superior,Casado,0,5.0,medio
+43,9991,Desempleado,Malo,Superior,Soltero,3,,alto
+31,6812,Empleado,Regular,Postgrado,Casado,0,16.24,medio
+76,7519,Desempleado,Malo,Básica,Soltero,1,16.44,alto
+73,4612,Empleado,Regular,Media,Soltero,1,50.94,alto
+24,9710,Empleado,Bueno,Media,Casado,1,27.43,bajo
+20,1198,Empleado,Regular,Superior,Divorciado,3,48.71,medio
+40,5238,Autónomo,Sin Historial,Postgrado,Casado,1,21.48,alto
+35,6089,Empleado,Sin Historial,Media,Divorciado,2,34.76,alto
+55,6257,Autónomo,Bueno,Postgrado,Soltero,0,37.11,alto
+32,7705,Autónomo,Regular,Postgrado,Casado,2,40.44,medio
+81,3719,Estudiante,Bueno,Media,Casado,1,23.03,bajo
+106,302,Estudiante,nan,Media,Viudo,0,24.33,medio
+45,986,Empleado,nan,Superior,Casado,1,25.53,alto
+91,4440,Empleado,Malo,Postgrado,Casado,2,5.21,medio
+56,4909,Empleado,Sin Historial,Media,Casado,1,28.74,medio
+74,3072,Empleado,Malo,Superior,Soltero,1,24.24,alto
+34,3124,Empleado,Regular,Media,Soltero,1,38.7,medio
+103,9519,Empleado,Bueno,Superior,Casado,2,31.37,medio
+107,8125,Empleado,Regular,Superior,Casado,2,50.05,alto
+61,3291,Desempleado,Malo,Superior,Casado,0,31.05,alto
+42,4033,Autónomo,Malo,Postgrado,Casado,1,21.57,alto
+34,5105,Empleado,Regular,Postgrado,Soltero,1,30.87,medio
+30,703,Autónomo,Sin Historial,Postgrado,Soltero,1,40.86,medio
+101,8133,Empleado,Bueno,Básica,Casado,2,3.4,bajo
+42,574,Empleado,Regular,Superior,Casado,1,19.27,alto
+85,5704,Autónomo,Malo,Media,Casado,2,,alto
+27,7848,Autónomo,Malo,Superior,Viudo,1,36.16,alto
+84,5208,Empleado,Malo,Superior,Viudo,1,37.91,alto
+35,6924,Desempleado,Bueno,Superior,Divorciado,3,31.52,medio
+103,3828,Jubilado,Bueno,Superior,Casado,1,5.0,bajo
+51,3230,Autónomo,Malo,Postgrado,Casado,0,,medio
+25,488,Autónomo,Regular,Media,Casado,3,26.42,medio
+57,7114,Autónomo,Bueno,Superior,Casado,1,22.48,medio
+100,9539,Empleado,Malo,Media,Soltero,1,30.08,alto
+59,3173,Empleado,Regular,Media,Divorciado,2,22.96,bajo
+58,1667,Empleado,Malo,Media,Divorciado,1,52.97,medio
+23,9829,Autónomo,Sin Historial,Postgrado,Divorciado,2,5.0,alto
+69,4114,Autónomo,Bueno,Postgrado,Casado,2,34.54,alto
+43,3553,Empleado,Bueno,Postgrado,Soltero,0,42.42,medio
+81,7761,Desempleado,Malo,Postgrado,Casado,1,40.52,alto
+76,1000,Jubilado,Malo,Media,Casado,1,41.81,alto
+73,9042,Estudiante,Malo,Media,Soltero,0,43.97,medio
+76,1388,Autónomo,Sin Historial,Superior,Casado,0,20.94,medio
+87,5450,Jubilado,Sin Historial,Superior,Soltero,2,13.48,alto
+50,3712,Empleado,nan,Superior,Casado,0,5.0,medio
+70,1367,Estudiante,Regular,Media,Soltero,2,24.56,alto
+39,8189,Empleado,Regular,Superior,Divorciado,0,18.34,medio
+38,9013,Estudiante,Regular,Superior,Casado,0,47.42,bajo
+87,454,Empleado,Bueno,Media,Divorciado,0,25.69,medio
+87,9816,Jubilado,Regular,Superior,Casado,0,14.54,bajo
+21,2772,Jubilado,Bueno,Superior,Soltero,1,12.17,alto
+92,3726,Empleado,Sin Historial,Superior,Soltero,1,,alto
+79,7232,Autónomo,Regular,Media,Soltero,3,29.67,alto
+79,4806,Desempleado,Regular,Superior,Viudo,1,,bajo
+41,2190,Autónomo,Regular,Básica,Casado,4,31.86,alto
+72,9108,Jubilado,Bueno,Media,Soltero,1,58.45,medio
+26,2875,Autónomo,Bueno,Superior,Soltero,0,24.15,medio
+20,5592,Empleado,Regular,Superior,Viudo,1,40.31,bajo
+48,1440,Empleado,Bueno,Media,Casado,1,47.8,alto
+57,8927,Empleado,Malo,Superior,Divorciado,2,1.63,alto
+53,6059,Estudiante,Sin Historial,Superior,Soltero,2,20.42,alto
+41,7010,Empleado,Sin Historial,Superior,Casado,1,45.92,alto
+23,7117,Autónomo,Malo,Superior,Soltero,3,19.51,alto
+83,9153,Autónomo,Bueno,Superior,Casado,1,36.22,medio
+101,2989,Autónomo,Sin Historial,Superior,Soltero,0,18.62,alto
+109,9218,Jubilado,Sin Historial,Media,Divorciado,1,23.32,alto
+92,6228,Desempleado,Bueno,Media,Soltero,2,21.49,alto
+21,6471,Empleado,Malo,Superior,Soltero,1,39.55,medio
+96,2863,Estudiante,Bueno,Superior,Soltero,1,33.02,medio
+23,1177,Estudiante,Sin Historial,Superior,Casado,0,31.48,medio
+68,4760,Autónomo,nan,Media,Casado,0,67.61,alto
+79,11,Desempleado,Bueno,Básica,Soltero,0,56.1,medio
+74,5252,Empleado,Sin Historial,Superior,Casado,0,0.28,alto
+83,4399,Empleado,Malo,Media,Casado,1,23.35,alto
+96,8234,Jubilado,nan,Superior,Soltero,1,66.4,alto
+92,9135,Empleado,Regular,Básica,Casado,1,21.38,medio
+25,5445,Estudiante,Sin Historial,Superior,Casado,0,61.32,medio
+43,6570,Jubilado,Bueno,Postgrado,Soltero,1,23.61,bajo
+68,9196,Empleado,Bueno,Media,Casado,4,26.49,medio
+62,8212,Jubilado,Bueno,Superior,Viudo,2,42.95,medio
+61,406,Empleado,nan,Básica,Divorciado,0,28.65,medio
+22,9206,Autónomo,Sin Historial,Superior,Soltero,2,,medio
+87,4431,Autónomo,Sin Historial,Superior,Casado,0,53.62,alto
+43,5243,Jubilado,Sin Historial,Superior,Divorciado,1,41.38,alto
+85,6542,Empleado,Bueno,Superior,Divorciado,1,32.12,bajo
+36,6936,Autónomo,Regular,Postgrado,Divorciado,1,55.1,alto
+101,8906,Autónomo,Bueno,Media,Casado,2,43.15,medio
+37,4146,Estudiante,Bueno,Básica,Soltero,3,19.0,bajo
+29,140,Autónomo,Bueno,Postgrado,Divorciado,2,59.7,medio
+64,4882,Empleado,Regular,Superior,Soltero,0,39.64,bajo
+18,6012,Empleado,Bueno,Postgrado,Soltero,1,26.79,alto
+107,963,Empleado,Bueno,Superior,Soltero,0,5.0,medio
+31,7151,Estudiante,Bueno,Postgrado,Soltero,1,9.34,medio
+81,8564,Empleado,Bueno,Superior,Casado,2,55.5,alto
+55,3610,Empleado,nan,Superior,Soltero,2,56.09,medio
+54,9884,Desempleado,Malo,Postgrado,Casado,0,31.28,alto
+28,6894,Empleado,nan,Superior,Soltero,0,3.45,bajo
+94,7311,Desempleado,Regular,Media,Casado,1,13.7,medio
+20,105,Autónomo,Bueno,Media,Soltero,0,5.64,alto
+50,5539,Estudiante,Malo,Media,Casado,0,5.1,medio
+23,9873,Empleado,Bueno,Media,Soltero,2,60.4,medio
+67,6787,Empleado,Bueno,Media,Divorciado,0,60.9,alto
+27,2137,Estudiante,Bueno,Superior,Casado,0,13.19,alto
+22,4445,Estudiante,Bueno,Superior,Casado,2,29.87,medio

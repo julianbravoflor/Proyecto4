@@ -8,11 +8,14 @@
     <style>
         body { padding-top: 50px; }
         .container { max-width: 800px; }
-        .opcion-habilitada { background-color: #d1e7dd; border-color: #badbcc; }
-        .opcion-deshabilitada { background-color: #f8d7da; border-color: #f5c2c7; color: #842029; }
+        /* Ajuste de colores para modo oscuro */
+        .opcion-habilitada { background-color: #1e392d; border-color: #28543f; color: #c3e6cb; }
+        .opcion-deshabilitada { background-color: #4a2126; border-color: #6a2e37; color: #f5c7c7; }
+        .list-group-item { color: inherit; } /* Heredar el color del texto del body */
+        .text-muted { color: #adb5bd !important; }
     </style>
 </head>
-<body>
+<body class="bg-dark text-light">
     <div class="container">
         <h1 class="text-center mb-4">🏦 CrediAvanza: Proyecto de Clasificación de Riesgo Crediticio</h1>
         <p class="text-center text-muted">Selecciona una opción para comenzar. El estado actual del proyecto se resetea al cargar el fichero CSV.</p>

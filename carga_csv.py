@@ -5,7 +5,8 @@ import pickle
 import os
 
 # RUTA CRÍTICA: El sistema asume que 'proyecto.csv' está en la carpeta raíz del proyecto.
-CSV_PATH = 'C:\\PYTHON\\Proyecto4\\proyecto.csv' 
+#CSV_PATH = 'C:\\PYTHON\\Proyecto4\\proyecto.csv' 
+CSV_PATH = 'C:\\PYTHON\\Proyecto4\\proyecto_1000.csv'
 
 def cargar_y_mostrar_csv(dataframe_file):
     """

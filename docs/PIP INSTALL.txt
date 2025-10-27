@@ -1,0 +1,5 @@
+pip install Flask pandas jupyter scikit-learn seaborn
+pip install scikit-learn
+pip install seaborn
+pip list
+pip install Flask pandas scikit-learn

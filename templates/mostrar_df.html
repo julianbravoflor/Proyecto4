@@ -8,17 +8,20 @@
     <style>
         body { padding: 20px; }
         .dataframe { font-size: 0.8rem; overflow-x: auto; }
-        .dataframe table { width: 100%; margin: 1em 0; border-collapse: collapse; }
-        .dataframe th, .dataframe td { padding: 0.5em 1em; text-align: left; border: 1px solid #dee2e6; }
-        .dataframe th { background-color: #f8f9fa; }
+        /* Ajuste de la tabla en modo oscuro */
+        .dataframe table { width: 100%; margin: 1em 0; border-collapse: collapse; background-color: #343a40; color: #f8f9fa; }
+        .dataframe th, .dataframe td { padding: 0.5em 1em; text-align: left; border: 1px solid #495057; }
+        .dataframe th { background-color: #212529; color: #adb5bd; }
+        .card-header { background-color: #17a2b8 !important; color: white !important; }
+        .card-body { background-color: #343a40; }
     </style>
 </head>
-<body>
+<body class="bg-dark text-light">
     <div class="container-fluid">
         <h1 class="mb-4">{{ titulo }}</h1>
 
         <div class="card mb-4">
-            <div class="card-header bg-primary text-white">
+            <div class="card-header">
                 Explicación Interna del Proceso
             </div>
             <div class="card-body">

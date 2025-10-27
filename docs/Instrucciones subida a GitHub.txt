@@ -1,0 +1,67 @@
+--- Crear en GitHub(browser) un repositorio nuevo que será donde se suba el proyecto. En nuestro caso "Proyecto4", dejando todo publico.
+
+--- Entrar en la carpeta donde está el proyecto
+C:\>cd C:\PYTHON\Proyecto4
+
+C:\PYTHON\Proyecto4>git init
+Initialized empty Git repository in C:/PYTHON/Proyecto4/.git/
+
+C:\PYTHON\Proyecto4>git add .
+
+C:\PYTHON\Proyecto4>git commit -m "Primer commit: Proyecto4"
+[master (root-commit) 18a208f] Primer commit: Proyecto4
+ 33 files changed, 1825 insertions(+)
+ create mode 100644 PIP INSTALL.txt
+ create mode 100644 Readme Test.txt
+ create mode 100644 __pycache__/carga_csv.cpython-313.pyc
+ create mode 100644 __pycache__/cargar_datos.cpython-313.pyc
+ create mode 100644 __pycache__/codificacion_categoricas.cpython-313.pyc
+ create mode 100644 __pycache__/codificacion_datos.cpython-313.pyc
+ create mode 100644 __pycache__/entrenamiento_modelos.cpython-313.pyc
+ create mode 100644 __pycache__/evaluacion_modelos.cpython-313.pyc
+ create mode 100644 __pycache__/limpieza_datos.cpython-313.pyc
+ create mode 100644 __pycache__/prediccion_riesgo.cpython-313.pyc
+ create mode 100644 carga_csv.py
+ create mode 100644 cargar_datos.py
+ create mode 100644 codificacion_categoricas.py
+ create mode 100644 codificacion_datos.py
+ create mode 100644 entrenamiento_modelos.py
+ create mode 100644 estado_app.pkl
+ create mode 100644 evaluacion_modelos.py
+ create mode 100644 limpieza_datos.py
+ create mode 100644 main.py
+ create mode 100644 prediccion_riesgo.py
+ create mode 100644 proyecto.csv
+ create mode 100644 templates/carga_csv.html
+ create mode 100644 templates/codificacion_categoricas.html
+ create mode 100644 templates/entrenamiento_modelos.html
+ create mode 100644 templates/error.html
+ create mode 100644 templates/evaluacion_modelos.html
+ create mode 100644 templates/formulario_prediccion.html
+ create mode 100644 templates/limpieza_datos.html
+ create mode 100644 templates/menu_principal.html
+ create mode 100644 templates/mostrar_df.html
+ create mode 100644 templates/proceso_pendiente.html
+ create mode 100644 templates/resultado_prediccion.html
+ create mode 100644 test_crediavanza.py
+
+C:\PYTHON\Proyecto4>git branch -M main
+
+C:\PYTHON\Proyecto4>git remote add origin https://github.com/julianbravoflor/Proyecto4.git
+
+C:\PYTHON\Proyecto4>git push -u origin main
+info: please complete authentication in your browser...
+Enumerating objects: 37, done.
+Counting objects: 100% (37/37), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (36/36), done.
+Writing objects: 100% (37/37), 42.26 KiB | 3.52 MiB/s, done.
+Total 37 (delta 5), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (5/5), done.
+To https://github.com/julianbravoflor/Proyecto4.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+
+C:\PYTHON\Proyecto4>
+
+----Verificar en GitHub (browser) que esté el proyecto
